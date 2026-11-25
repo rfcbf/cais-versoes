@@ -1,7 +1,7 @@
 {
   "version": "0.6.3",
   "notes": "- Ao assumir uma demanda que o Jira não deixa levar direto para desenvolvimento, o Cais oferece o caminho pelo status de espera (como \"Desenvolvimento, passando por Aguardando desenvolvimento\") e faz as transições em sequência. O mesmo vale ao mover o card para homologação.\n- Se o Jira não oferecer o passo seguinte, o card fica no status de espera, o Cais avisa e mover o card continua pendente na fase.",
-  "pub_date": "2026-11-25T12:54:45.744Z",
+  "pub_date": "2026-11-25T12:56:24.757Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUd1MnYvaW9QRzJzMnlINFl0ajJHdG5HWlBvdlY3YmUxZ1hDMDlyYnFNUjh2cFplVVFJWkRod05LNmVCV2g3ODdkaitkaU9laXU1Nkp1MWVCSitHTE5iU3VwcjB6RlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjExMDk0CWZpbGU6Q2Fpcy5hcHAudGFyLmd6CXZlcnNpb246MC42LjMKM2lzelpNYUxQcGc5VFZscE91MEZVME1vak42bytyaXA0cmJQczlDNmpnTDJVV1V4VEEvd2lUZHp5ZVRLNkdGUTlLUVUvSGdqaFptY2FJazUvbmxTRHc9PQo=",
@@ -10,6 +10,10 @@
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUd1MnYvaW9QRzl4dm51RGQxWlJDaXpPYThVdHNKcFdvOUlBMkIrYkNteDFtTGY2VzhkZmdBTWZTT3NnQ0UwM2ZFQ2Y0MTY2SHVXdmJNRXo0dUFnWTd3WmNBcmNxNFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjExMjg0CWZpbGU6Q2Fpcy5hcHAudGFyLmd6CXZlcnNpb246MC42LjMKTEJLb3JpcnFNTDQ5eFZjRUQrVnRnK1VScHFxd1h0RzhoSTlFc3lmYmMyVnJyMlFseDRWeEpQTjZTVkdHdk5aRy81Ymx3Z09Kc1VhNlNtcnhZTDZRREE9PQo=",
       "url": "https://raw.githubusercontent.com/rfcbf/cais-versoes/main/0.6.3/Cais_0.6.3_x86_64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUd1MnYvaW9QR3kwUFpObTdaaHpNVzUrOWtNS2pvSjRaTWxwTzd6aFowUUZrU2IweGFHT0d5Yjh1c0RocXVpK2U0ZkYxa0NiNE52dE94TjNHWjJMWGdSYmZROGNxT1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjExMzgyCWZpbGU6Q2Fpc18wLjYuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjMKSU5oTWhHdi9MM1VOR05FV1dwWnBLYTJYTmZHcDI3aUFrWi9IR0dubGp0ZmRxS0JQMkNNUVhuSStKWGlqU2FVaFlJWFdFMFpmbDNyS2JuQlFuYkg5QWc9PQo=",
+      "url": "https://raw.githubusercontent.com/rfcbf/cais-versoes/main/0.6.3/Cais_0.6.3_x64-setup.exe"
     }
   }
 }
