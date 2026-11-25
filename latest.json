@@ -1,11 +1,15 @@
 {
   "version": "0.6.1",
   "notes": "- O Cais se atualiza sozinho: avisa quando há versão nova, mostra o que mudou e atualiza e reinicia com um clique.\n- O token de leitura das versões já vem no Cais. Em Ajustes > Atualizações, preencha só se precisar trocar.\n- O instalador de cada versão também fica nos Releases do repositório das versões.",
-  "pub_date": "2026-11-25T11:33:04.353Z",
+  "pub_date": "2026-11-25T11:35:52.395Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUd1MnYvaW9QRzlQQ0srTTRaWmgyQVZjM0k0eFdTSU5GTElpTkVBZkwzb0RBeW9ySGFwZWx4Rk5sbC9sOWVZY3EzYmIra0ZlNmFRaTF6bi9aTVBjQlBOaW5pU2dWRWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjA2MzgzCWZpbGU6Q2Fpcy5hcHAudGFyLmd6CXZlcnNpb246MC42LjEKbGttWHdxZnZIYThGTDh3dnMzY09ld1BSMUh1RmNXaHR0a09EYW50THlrdmI5NCsyZmxFU2w0NFN2MzhoVFdlb0tmdndVTWh5aXpIZ2IwQ2RqVEsvQkE9PQo=",
       "url": "https://raw.githubusercontent.com/rfcbf/cais-versoes/main/0.6.1/Cais_0.6.1_aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUd1MnYvaW9QRzVFaXNBelVVeFMrWCtVSjZSK05MUDZnN1ZRa0JIU1l1V1BnOHJiYnZFdzh0S3A5Q1hVZ1o4NzJJVG5pK1A3Ly9DM1JwYnM2ZzZWWlNDTXRhZWxsUkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjA2NTUxCWZpbGU6Q2Fpcy5hcHAudGFyLmd6CXZlcnNpb246MC42LjEKVUtRUTdIU280YWphamF5ZlBkVkw2eGVzUDUrclBQcGxoSGdRMFE2RWVJSGlCa0dhNVo0bFJieGw5TjZweS9vM0JkanNXWG90dFNvc2tnNVpVMndYRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/rfcbf/cais-versoes/main/0.6.1/Cais_0.6.1_x86_64.app.tar.gz"
     }
   }
 }
