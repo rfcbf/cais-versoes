@@ -1,7 +1,7 @@
 {
   "version": "0.6.2",
   "notes": "- No Mac, o Cais baixado pelo navegador não aparece mais como danificado: agora ele vem assinado e conferido pela Apple e abre direto na primeira instalação.",
-  "pub_date": "2026-11-25T12:27:09.880Z",
+  "pub_date": "2026-11-25T12:35:41.615Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUd1MnYvaW9QRzN6elo2ZFdtclpyUDRaZWFLQnJhMUVTTnQ4YWIrMkZCdys3L3I1RUJVVlFrSG0vRXRrTnRwSlJqWmd2ajFQRURmUThiUElIWFR3dUpTSDVCQUd1WUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjA5NDU3CWZpbGU6Q2Fpcy5hcHAudGFyLmd6CXZlcnNpb246MC42LjIKdVh5UldUc1M0VnJkTFFpendpNXhhOFRzMUgxZlFiYVZKN1R1N2x5RGg4QU43eUdmejFHOFRzREdXZEcwTTlOWWp0dmxjNUdWN1ZIRTZEMzRvNW9FQ0E9PQo=",
@@ -10,6 +10,10 @@
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUd1MnYvaW9QRzUyaFROUVhlNEJPbVhEQXoyeWxJU0dUS05qbkhjanQ5QmNvTjZsR2t2ejI5N04xYklRb0pvMHhPamhHdkZRWnhZVVhyb05HYkpRdmRrVW05YlQ0RVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjA5NjI4CWZpbGU6Q2Fpcy5hcHAudGFyLmd6CXZlcnNpb246MC42LjIKNWFHTG9lQ1FEMXpJaGE3M2ZQSzNzMGlsaVRiQ05yTmY2MzRDQ0pBaFVXM0xnYy96czZSeVl6Zm5MOFVhMFpjVDN4R3ZHTU8yblJYQzRqVGJJSzBEQlE9PQo=",
       "url": "https://raw.githubusercontent.com/rfcbf/cais-versoes/main/0.6.2/Cais_0.6.2_x86_64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWUd1MnYvaW9QRzY5U2tpSUcyQ1hHV2ZnblUyVnJNMXBDdm1PcEpQNUd4RmlyTWxlUmxCd0t6WFpKam0vR0VCODZrK3BjL1BFY1NQbjZ0ZU1EckJ6em9GL096RUk2ZWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjEwMTQwCWZpbGU6Q2Fpc18wLjYuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjIKd3o1a2tyVllkZVRXSGZHblQrcHpzZTJ3RW9UTkJFTWRWZHlvMkptMysrZUhjK2VpdGJNdHE1QWp4d3k5SWZ4cVpHN2dTclVrMERKZjlSM2JCaGJ3Q2c9PQo=",
+      "url": "https://raw.githubusercontent.com/rfcbf/cais-versoes/main/0.6.2/Cais_0.6.2_x64-setup.exe"
     }
   }
 }
