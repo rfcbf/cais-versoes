@@ -1,6 +1,6 @@
 {
   "version": "0.6.3",
-  "notes": "- Ao assumir uma demanda que o Jira não deixa levar direto para desenvolvimento, o Cais oferece o caminho pelo status de espera (como \"Desenvolvimento, passando por Aguardando desenvolvimento\") e faz as transições em sequência. O mesmo vale ao mover o card para homologação.\n- Se o Jira não oferecer o passo seguinte, o card fica no status de espera, o Cais avisa e mover o card continua pendente na fase.",
+  "notes": "Versão 0.6.3 · Mover o card pelo caminho do Jira\n- Ao assumir uma demanda que o Jira não deixa levar direto para desenvolvimento, o Cais oferece o caminho pelo status de espera (como \"Desenvolvimento, passando por Aguardando desenvolvimento\") e faz as transições em sequência. O mesmo vale ao mover o card para homologação.\n- Se o Jira não oferecer o passo seguinte, o card fica no status de espera, o Cais avisa e mover o card continua pendente na fase.\n\nVersão 0.6.2 · Instalação sem aviso no Mac\n- No Mac, o Cais baixado pelo navegador não aparece mais como danificado: agora ele vem assinado e conferido pela Apple e abre direto na primeira instalação.",
   "pub_date": "2026-11-25T12:56:24.757Z",
   "platforms": {
     "darwin-aarch64": {
